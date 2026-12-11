@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/turmuhren-plakat_luminance.jpg",
+  "metadata": null,
+  "name": "turmuhren-plakat",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 101,
+    "width": 2480,
+    "height": 3307,
+    "isRotated": false,
+    "originalWidth": 2480,
+    "originalHeight": 3508
+  },
+  "resources": {
+    "originalImage": "turmuhren-plakat_original.jpg",
+    "croppedImage": "turmuhren-plakat_cropped.jpg",
+    "thumbnailImage": "turmuhren-plakat_thumbnail.jpg",
+    "luminanceImage": "turmuhren-plakat_luminance.jpg"
+  },
+  "created": 1796989057555,
+  "updated": 1796989057555
+}
